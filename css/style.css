@@ -626,7 +626,9 @@ h5,
 .bordercolor13 {
   border-color: #AE00D4 !important;
 }
-
+.bordercolor14 {
+   border-color: #D41B19 !important;
+}
 .textcolor1 {
   color: #7DDF9B !important;
 }
@@ -9988,6 +9990,7 @@ section.math-hach>.seven-section>.seven-section-block {
   container-type: inline-size;
   container-name: pricing-item;
   transition: .5s ease-in-out;
+  background: #fff;
 }
 
 .pricing-item:hover {
@@ -10382,7 +10385,16 @@ section.math-hach>.seven-section>.seven-section-block {
   background: #fff;
   border: 2px solid #AE00D4;
 }
+.button-color-14 {
+  background: #D41B19;
+  border: 2px solid #D41B19;
+}
 
+.button-color-14:hover {
+  color: #D41B19;
+  background: #fff;
+  border: 2px solid #D41B19;
+}
 .pricing-header_top_hit {
   background: rgb(255, 255, 255);
   background: linear-gradient(45deg, rgba(255, 255, 255, 1) 76%, rgba(255, 86, 66, 1) 76%, rgba(255, 86, 66, 1) 88%, rgba(255, 255, 255, 1) 88%);
@@ -10433,6 +10445,10 @@ section.math-hach>.seven-section>.seven-section-block {
   margin: -60px 0px 70px;
 }
 
+
+
+
+
 @media (max-width: 640px) {
   .btn-reviews-pricing_desctop {
     display: none !important;
@@ -10465,8 +10481,53 @@ section.math-hach>.seven-section>.seven-section-block {
     text-align: center;
   }
 }
-
-
+.pricing_ege {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+}
+.reviews-pricing-item_ege{
+  min-width: 250px;
+  max-width: 500px;
+}
+.pricing_ege .pricing-item_icon>img {
+    position: relative;
+    top: -18px;
+    width: 66px;
+    right: 0px;
+}
+.pricing-header_top_hit__ege {
+    background: rgb(255, 255, 255);
+    background: linear-gradient(45deg, rgba(255, 255, 255, 1) 77%, #33c7a2 77%, #33c7a2 86%, rgba(255, 255, 255, 1) 86%) !important;
+}
+@media (max-width: 1200px) {
+  .pricing_ege {
+    grid-template-columns: 48% 48%;
+  }
+  .container_ege {
+    min-width: 100%;
+  }
+  .pricing-header_top_hit__ege {
+    background: rgb(255, 255, 255);
+    background: linear-gradient(45deg, rgba(255, 255, 255, 1) 81%, #33c7a2 81%, #33c7a2 90%, rgba(255, 255, 255, 1) 90%) !important;
+}
+}
+@media (max-width: 930px) {
+  .pricing-header_top_hit__ege {
+    background: rgb(255, 255, 255);
+    background: linear-gradient(45deg, rgba(255, 255, 255, 1) 76%, #33c7a2 76%, #33c7a2 88%, rgba(255, 255, 255, 1) 88%) !important;
+}
+}
+@media (max-width: 600px) {
+  .pricing_ege {
+    grid-template-columns: 1fr;
+  }
+   .pricing-header_top_hit__ege {
+    background: rgb(255, 255, 255);
+    background: linear-gradient(45deg, rgba(255, 255, 255, 1) 81%, #33c7a2 81%, #33c7a2 88%, rgba(255, 255, 255, 1) 88%) !important;
+}
+}
 /*---- Модальное окно для рекламы акций -----*/
 
 .advertising-banner .uk-close {
