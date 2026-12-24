@@ -574,7 +574,22 @@ h5,
 .color28 {
   background-color: #e2f7f2 !important;
 }
+.color29 {
+  background-color: #EBC63F !important;
+}
 
+.color30 {
+  background-color: #F56666 !important;
+}
+.color31 {
+  background-color: #F79C61 !important;
+}
+.color32 {
+  background-color: #FE5166 !important;
+}
+.color33 {
+  background-color: #AF65A7 !important;
+}
 .bordercolor1 {
   border-color: #33C7A2 !important;
 }
@@ -628,6 +643,23 @@ h5,
 }
 .bordercolor14 {
    border-color: #D41B19 !important;
+}
+
+.bordercolor29 {
+  border-color: #EBC63F !important;
+}
+
+.bordercolor30 {
+  border-color: #F56666 !important;
+}
+.bordercolor31 {
+  border-color: #F79C61 !important;
+}
+.bordercolor32 {
+  border-color: #FE5166 !important;
+}
+.bordercolor33{
+  border-color: #AF65A7 !important;
 }
 .textcolor1 {
   color: #7DDF9B !important;
@@ -10395,6 +10427,57 @@ section.math-hach>.seven-section>.seven-section-block {
   background: #fff;
   border: 2px solid #D41B19;
 }
+
+.button-color-29 {
+  background: #EBC63F;
+  border: 2px solid #EBC63F;
+}
+
+.button-color-29:hover {
+  color: #EBC63F;
+  background: #fff;
+  border: 2px solid #EBC63F;
+}
+.button-color-30 {
+  background: #F56666;
+  border: 2px solid #F56666;
+}
+
+.button-color-30:hover {
+  color: #F56666;
+  background: #fff;
+  border: 2px solid #F56666;
+}
+.button-color-31 {
+  background: #F79C61;
+  border: 2px solid #F79C61;
+}
+
+.button-color-31:hover {
+  color: #F79C61;
+  background: #fff;
+  border: 2px solid #F79C61;
+}
+.button-color-32 {
+  background: #FE5166;
+  border: 2px solid #FE5166;
+}
+
+.button-color-32:hover {
+  color: #FE5166;
+  background: #fff;
+  border: 2px solid #FE5166;
+}
+.button-color-33 {
+  background: #AF65A7;
+  border: 2px solid #AF65A7;
+}
+
+.button-color-33:hover {
+  color: #AF65A7;
+  background: #fff;
+  border: 2px solid #AF65A7;
+}
 .pricing-header_top_hit {
   background: rgb(255, 255, 255);
   background: linear-gradient(45deg, rgba(255, 255, 255, 1) 76%, rgba(255, 86, 66, 1) 76%, rgba(255, 86, 66, 1) 88%, rgba(255, 255, 255, 1) 88%);
@@ -10491,15 +10574,18 @@ section.math-hach>.seven-section>.seven-section-block {
   min-width: 250px;
   max-width: 500px;
 }
-.pricing_ege .pricing-item_icon>img {
-    position: relative;
-    top: -18px;
-    width: 66px;
-    right: 0px;
-}
+ 
 .pricing-header_top_hit__ege {
     background: rgb(255, 255, 255);
     background: linear-gradient(45deg, rgba(255, 255, 255, 1) 77%, #33c7a2 77%, #33c7a2 86%, rgba(255, 255, 255, 1) 86%) !important;
+}
+.pricing-item_price_old {
+  text-decoration: line-through;
+  font-weight: 500;
+  font-family: "Nunito-Bold";
+}
+div.pricing-item_price_old ~ span {
+  font-size: 16px !important;
 }
 @media (max-width: 1200px) {
   .pricing_ege {
